@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Raw RF recordings, generated reports & local DBs (never commit)
+*.iq
+*.wav
+*.sigmf-data
+*.db
+data/raw/
+reports/
